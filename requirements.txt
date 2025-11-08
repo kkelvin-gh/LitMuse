@@ -1,0 +1,4 @@
+gutenberg-cleaner
+requests
+tqdm
+beautifulsoup4
